@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch Radar · pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="sweep"></span><div><h1>Launch Radar</h1><p>protocols with no token on record, valued from their own record, with a costed plan to farm each</p></div></div>
+  <div id="snap" class="snap"></div>
+</header>
+<section id="kpis" class="kpis"></section>
+<section id="ledger" class="panel ledger"></section>
+<section id="evidence" class="panel evidence"></section>
+<section id="controls" class="controls">
+  <nav id="tabs" class="tabs"></nav>
+  <div id="seg" class="seg"></div>
+  <div class="row">
+    <input id="f-q" type="search" placeholder="Search name, chain, category" aria-label="Search">
+    <select id="f-cat" aria-label="Category"></select>
+    <select id="f-chain" aria-label="Chain"></select>
+    <label>Deposit <select id="f-dep"><option value="1000">$1,000</option><option value="10000">$10,000</option><option value="50000">$50,000</option><option value="250000">$250,000</option></select></label>
+    <label>Farmers' share <select id="f-share"><option value="0.03">3%</option><option value="0.05">5%</option><option value="0.1">10%</option></select></label>
+    <button id="f-reset" class="reset">Clear filters</button>
+  </div>
+</section>
+<div id="count" class="count"></div>
+<main id="table"></main>
+<div id="scrim" class="scrim"></div>
+<aside id="detail" class="detail" hidden></aside>
+<script src="../data.js"></script>
+<script src="js/format.js"></script>
+<script src="core/model.js"></script>
+<script src="core/farm.js"></script>
+<script src="js/cover.js"></script>
+<script src="js/evidence.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/board.js"></script>
+<script src="js/detail.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
